@@ -1077,7 +1077,10 @@
     "https://www.securityweek.com/100000-potentially-impacted-by-colorado-data-breach/",
     "https://www.securityweek.com/hex-package-manager-warns-of-potential-data-breach/",
     "https://www.securityweek.com/sap-confirms-cyberattack-source-code-reportedly-compromised/",
-    "https://www.cisa.gov/news-events/alerts/2026/11/27/cisa-adds-three-known-exploited-vulnerabilities-catalog"
+    "https://www.cisa.gov/news-events/alerts/2026/11/27/cisa-adds-three-known-exploited-vulnerabilities-catalog",
+    "https://thehackernews.com/2026/11/pcloud-password-manager-hit-by-cyber.html",
+    "https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/",
+    "https://www.bleepingcomputer.com/news/security/q-dir-and-desktopok-windows-utilities-compromised-to-push-python-rat/"
   ],
-  "last_digest": "2026-11-27T22:27:31.120503+00:00"
+  "last_digest": "2026-11-28T21:29:44.312892+00:00"
 }

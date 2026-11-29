@@ -1,41 +1,41 @@
 # AI & Cyber Intelligence Digest
 
-Generated: 2026-11-28T21:29:44.312192+00:00
+Generated: 2026-11-29T21:32:46.450302+00:00
 
 A prioritized briefing of recent cybersecurity and artificial intelligence developments.
 
 ## Other notable developments
 
-### [College Board confirms data breach after unauthorized password changes](https://www.bleepingcomputer.com/news/security/college-board-confirms-data-breach-after-unauthorized-password-changes/)
+### [New Balance Japan suffers breach exposing 3.7 million customer records](https://www.bleepingcomputer.com/news/security/new-balance-japan-suffers-breach-exposing-37-million-customer-records/)
 
 **Low · Data Breaches · Score 10 · BleepingComputer**
 
-College Board has confirmed it suffered a data breach after students reported unexpected password changes on Thanksgiving, and the organization said threat actors gained access to its account registration and financial aid application systems.
+New Balance Japan has announced it suffered a third-party data breach that exposed 3.74 million customer records from its online store.
 
 **Why it matters:** Potentially affected organizations and individuals should follow confirmed notifications, review exposed-data risk, and strengthen monitoring for follow-on fraud or credential abuse.
 
-### [Q-Dir and DesktopOK Windows utilities compromised to push Python RAT](https://www.bleepingcomputer.com/news/security/q-dir-and-desktopok-windows-utilities-compromised-to-push-python-rat/)
+### [Webz.io launches self-service dark web APIs with free monthly credits](https://www.bleepingcomputer.com/news/security/webzio-launches-self-service-dark-web-apis-with-free-monthly-credits/)
 
-**Low · Malware · Score 0 · BleepingComputer**
+**Low · General Cybersecurity · Score 0 · BleepingComputer**
 
-Official distribution channels for the Q-Dir and DesktopOK Windows utilities were compromised to deliver trojanized installers containing Python-based remote access malware.
+Webz.io has launched five self-service dark web APIs to help security teams uncover breached accounts, stolen session cookies, exposed API keys, and underground discussions about their organizations.
 
 **Why it matters:** Security teams should review the original reporting, determine whether the development affects their environment, and adjust monitoring or controls when supported by verified details.
 
-### [pCloud Password Manager Hit by Cyber Attack Involving Email Address Exposure and Login Attempts](https://thehackernews.com/2026/11/pcloud-password-manager-hit-by-cyber.html)
+### [Hackers Got Into the Air Force Cloud Computing System but Critical Parts Not Impacted](https://www.securityweek.com/hackers-got-into-the-air-force-cloud-computing-system-but-critical-parts-not-impacted/)
 
-**Low · General Cybersecurity · Score 0 · The Hacker News**
+**Low · Critical Vulnerabilities · Score 0 · SecurityWeek**
 
-Cross-platform password manager pCloud Pass has confirmed it was targeted by a cyber attack after users reported seeing unknown devices being connected to their accounts.
+The incident is under investigation with the White House’s National Security Council and Homeland Security Council.
 
 **Why it matters:** Security teams should review the original reporting, determine whether the development affects their environment, and adjust monitoring or controls when supported by verified details.
 
 ## Sources
 
-- The Hacker News: success (1 new)
+- The Hacker News: no_new_articles (0 new)
 - BleepingComputer: success (2 new)
 - Krebs on Security: no_new_articles (0 new)
-- SecurityWeek: no_new_articles (0 new)
+- SecurityWeek: success (1 new)
 - CISA Cybersecurity Advisories: no_new_articles (0 new)
 - MIT News AI: no_new_articles (0 new)
 - Google AI: no_new_articles (0 new)

@@ -1,186 +1,188 @@
 # AI & Cyber Intelligence Digest
 
-Generated: 2026-12-03T16:14:53.722169+00:00
+Generated: 2026-12-04T21:47:34.092618+00:00
 
 A prioritized briefing of recent cybersecurity and artificial intelligence developments.
 
+## Critical stories
+
+### [CISA Adds Three Known Exploited Vulnerabilities to Catalog](https://www.cisa.gov/news-events/alerts/2026/12/04/cisa-adds-three-known-exploited-vulnerabilities-catalog)
+
+**Critical · Active Exploitation · Score 61 · CISA Cybersecurity Advisories**
+
+CISA has added three new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation.
+
+**Why it matters:** Defenders should treat this as an immediate exposure-management priority, confirm whether affected systems are internet-facing, review available indicators, and apply verified vendor mitigations or updates.
+
+**CVEs:** CVE-2026-139934, CVE-2026-80325, CVE-2026-80326
+
+### [Hackers Target Acronis Backup Plugin for cPanel and WHM in Active Exploitation Campaign](https://thehackernews.com/2026/12/hackers-target-acronis-backup-plugin.html)
+
+**Critical · Active Exploitation · Score 59 · The Hacker News**
+
+The U.S.
+
+**Why it matters:** Defenders should treat this as an immediate exposure-management priority, confirm whether affected systems are internet-facing, review available indicators, and apply verified vendor mitigations or updates.
+
+**CVEs:** CVE-2026-87887
+
 ## Other notable developments
 
-### [HPE Patches Two 10.0-Rated Flaws That Could Allow Full Appliance Takeover and Data Access](https://thehackernews.com/2026/12/hpe-patches-two-100-rated-flaws-that.html)
+### [Hackers now exploiting critical Veeam flaws patched in August](https://www.bleepingcomputer.com/news/security/hackers-now-exploiting-critical-veeam-flaws-patched-in-august/)
 
-**Medium · Cloud Security · Score 26 · The Hacker News**
+**Medium · Active Exploitation · Score 25 · BleepingComputer**
 
-Hewlett Packard Enterprise (HPE) has shipped security updates for two maximum-severity security flaws in Networking Central On-Premises (COP) that, if successfully exploited, could allow an attacker to seize control of affected devices and access sensitive information.
+Two critical-severity Veeam vulnerabilities patched in August are now being actively exploited in attacks, according to the Canadian Centre for Cyber Security.
 
-**Why it matters:** Organizations should inventory potentially affected products, review the original advisory and prioritize the available security update, and monitor for credible exploitation evidence.
+**Why it matters:** Defenders should treat this as an immediate exposure-management priority, confirm whether affected systems are internet-facing, review available indicators, and apply verified vendor mitigations or updates.
 
-**CVEs:** CVE-2026-137285
+### [Hackers exploit new Acronis Backup vulnerability in the wild](https://www.bleepingcomputer.com/news/security/acronis-warns-of-new-backup-plugin-flaw-exploited-in-attacks/)
 
-### [New Django4Shell Vulnerability Enables Django RCE via GeoDjango Form Validation](https://thehackernews.com/2026/12/new-django4shell-vulnerability-enables.html)
+**Medium · Active Exploitation · Score 25 · BleepingComputer**
 
-**Medium · Critical Vulnerabilities · Score 22 · The Hacker News**
+Acronis has released hotfixes for an actively exploited vulnerability in its cPanel, WebHost Manager (WHM), and Plesk backup extension.
 
-The maintainers of Django have released versions 6.1.4, 6.0.11, and 5.2.20 to address seven security vulnerabilities, including a critical security flaw that could potentially enable remote code execution.
+**Why it matters:** Defenders should treat this as an immediate exposure-management priority, confirm whether affected systems are internet-facing, review available indicators, and apply verified vendor mitigations or updates.
 
-**Why it matters:** Organizations should inventory potentially affected products, review the original advisory, and monitor for credible exploitation evidence.
+### [UK Advances Targeted Ransomware Payment Ban](https://www.securityweek.com/uk-advances-targeted-ransomware-payment-ban/)
 
-**CVEs:** CVE-2026-124827
+**Medium · Ransomware · Score 24 · SecurityWeek**
 
-### [Defense Critical Infrastructure Community Coordination Guide](https://www.cisa.gov/resources-tools/resources/defense-critical-infrastructure-community-coordination-guide)
-
-**Medium · Government Advisories · Score 20 · CISA Cybersecurity Advisories**
-
-Military installations depend on critical infrastructure—including electricity, water, transportation, communications, fuel and other essential services—often owned and operated by private utilities, commercial partners, and local government.
+Public sector organizations and critical infrastructure operators will be banned from paying ransoms, and larger firms must report attacks.
 
 **Why it matters:** Security teams should review the original reporting, determine whether the development affects their environment, and adjust monitoring or controls when supported by verified details.
 
-### [Lunex Stealer Targets European Hospitality Firms With Fake Google Translate Extension](https://thehackernews.com/2026/12/lunex-stealer-targets-european.html)
+### [U.K. to Ban Hospitals, Schools, and Critical Infrastructure From Paying Ransomware Gangs](https://thehackernews.com/2026/12/uk-to-ban-hospitals-schools-and.html)
 
-**Low · Malware · Score 12 · The Hacker News**
+**Medium · Ransomware · Score 24 · The Hacker News**
 
-Cybersecurity researchers have disclosed details of a new delivery chain that has been used to deliver an information stealer and malware-as-a-service (MaaS) platform known as Lunex in attacks targeting the hospitality sector in Europe.
+The U.K.
 
 **Why it matters:** Security teams should review the original reporting, determine whether the development affects their environment, and adjust monitoring or controls when supported by verified details.
 
-### [Accenture Responds to INC Ransomware Group’s Data Theft Claims](https://www.securityweek.com/accenture-responds-to-inc-ransomware-groups-data-theft-claims/)
+### [Another Acronis Backup Plugin Zero-Day Exploited in Attacks](https://www.securityweek.com/another-acronis-backup-plugin-zero-day-exploited-in-attacks/)
+
+**Medium · Active Exploitation · Score 18 · SecurityWeek**
+
+A high-severity improper authorization flaw in the plugin could lead to sensitive information disclosure.
+
+**Why it matters:** Security teams should review the original reporting, determine whether the development affects their environment, and adjust monitoring or controls when supported by verified details.
+
+### [Foxconn Confirms Server Hack Amid $15 Million Extortion Attempt](https://www.securityweek.com/foxconn-confirms-server-hack-amid-15-million-extortion-attempt/)
 
 **Low · Ransomware · Score 12 · SecurityWeek**
 
-Accenture says the incident is limited to a service delivery environment for one client after INC claimed to steal 35 GB of data.
+The WhiteArmor ransomware group claims to have stolen recruitment and employee records from Foxconn and is demanding a ransom.
 
 **Why it matters:** Security teams should review the original reporting, determine whether the development affects their environment, and adjust monitoring or controls when supported by verified details.
 
-### [UK announces ransomware payment ban for public sector orgs](https://www.bleepingcomputer.com/news/security/uk-will-ban-public-sector-orgs-from-paying-ransomware-gangs/)
+### [Acquia Data Breach Puts Customer Credentials at Risk](https://www.securityweek.com/acquia-data-breach-puts-customer-credentials-at-risk/)
 
-**Low · Ransomware · Score 12 · BleepingComputer**
+**Low · Data Breaches · Score 10 · SecurityWeek**
 
-The United Kingdom has announced that public sector organizations and critical national infrastructure providers will be banned from paying ransoms following ransomware attacks.
-
-**Why it matters:** Security teams should review the original reporting, determine whether the development affects their environment, and adjust monitoring or controls when supported by verified details.
-
-### [Iran-Linked Hackers Escalate Campaign Targeting U.S. and U.K. Water and Energy Systems](https://thehackernews.com/2026/12/iran-linked-hackers-escalate-campaign.html)
-
-**Low · Nation-State Activity · Score 12 · The Hacker News**
-
-A pro-Iranian group has been linked to a "sustained campaign" targeting internet-exposed industrial control systems (ICS) spanning water, wastewater, and energy organizations in the U.S.
-
-**Why it matters:** Security teams should review the original reporting, determine whether the development affects their environment, and adjust monitoring or controls when supported by verified details.
-
-### [Momentic builds software tests that adapt as products change](https://openai.com/business/customer-stories/momentic)
-
-**Low · Nation-State Activity · Score 12 · OpenAI News**
-
-Using GPT-6.2 Sol and GPT-6 Luna, Momentic’s agents test workflows, bug-bash apps, diagnose failures, and more, freeing engineers to build.
-
-**Why it matters:** Security teams should review the original reporting, determine whether the development affects their environment, and adjust monitoring or controls when supported by verified details.
-
-### [Patches Take Weeks, Here's What to Do Until Then](https://thehackernews.com/2026/12/patches-take-weeks-heres-what-to-do.html)
-
-**Low · Data Breaches · Score 10 · The Hacker News**
-
-When a new vulnerability comes out, most teams wait for the patch.
+The company is urging customers to revoke and reissue any credentials stored in their Acquia environments and pipelines.
 
 **Why it matters:** Potentially affected organizations and individuals should follow confirmed notifications, review exposed-data risk, and strengthen monitoring for follow-on fraud or credential abuse.
 
-### [Port of Rotterdam Authority discloses data breach after cyberattack](https://www.bleepingcomputer.com/news/security/port-of-rotterdam-authority-investigates-data-breach-exposing-employee-info/)
+### [Woolworths discloses data breach affecting up to 14 million Australians](https://www.bleepingcomputer.com/news/security/woolworths-discloses-data-breach-affecting-14-million-australians/)
 
 **Low · Data Breaches · Score 10 · BleepingComputer**
 
-The Port of Rotterdam Authority says that threat actors have gained access to employees' personal information in a recent cyberattack.
+Woolworths Group, the largest supermarket chain in Australia and New Zealand, said today that attackers accessed a customer database containing the personal information of up to 14 million Australians.
 
 **Why it matters:** Potentially affected organizations and individuals should follow confirmed notifications, review exposed-data risk, and strengthen monitoring for follow-on fraud or credential abuse.
 
-### [Lawmakers Probe Data Security at ID Verification Firms](https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/)
+### [DoorDash discloses data breach caused by AI-powered cyberattack](https://www.bleepingcomputer.com/news/security/doordash-discloses-data-breach-caused-by-ai-powered-cyberattack/)
 
-**Low · Data Breaches · Score 10 · Krebs on Security**
+**Low · Data Breaches · Score 10 · BleepingComputer**
 
-Lawmakers in the House and Senate are investigating the data security and privacy practices of leading ID verification companies, following the recent data breach at IDScan.net that exposed digital scans of more than 153 million drivers licenses from people in the United States and Canada.
+DoorDash is notifying users of a data breach after threat actors used automated AI tools to breach the company's systems and steal customer information.
 
 **Why it matters:** Potentially affected organizations and individuals should follow confirmed notifications, review exposed-data risk, and strengthen monitoring for follow-on fraud or credential abuse.
 
-### [Zero-Click attacks in Microsoft 365 Copilot enabled data theft](https://www.bleepingcomputer.com/news/security/zero-click-attacks-in-microsoft-365-copilot-enabled-data-theft/)
+### [JetBrains TeamCity Vulnerability Exploited One Day After Disclosure](https://www.securityweek.com/jetbrains-teamcity-vulnerability-exploited-one-day-after-disclosure/)
 
-**Low · AI Security · Score 8 · BleepingComputer**
+**Low · Critical Vulnerabilities · Score 4 · SecurityWeek**
 
-Three zero-click attacks, collectively called ReLeak, bypass prompt injection protections in Microsoft 365 Copilot and could let an attacker extract confidential information from internal emails without any interaction from the target.
-
-**Why it matters:** Security and technology teams should assess the development for changes to model risk, data handling, access controls, and their existing AI governance.
-
-### [Critical vBulletin Flaw Gets Public Exploit for Unauthenticated Remote Code Execution](https://thehackernews.com/2026/12/critical-vbulletin-flaw-gets-public.html)
-
-**Low · Critical Vulnerabilities · Score 8 · The Hacker News**
-
-A proof-of-concept exploit is now public for a critical flaw in vBulletin that allows anyone without an account to run operating system commands on a self-hosted forum server.
-
-**Why it matters:** Organizations should inventory potentially affected products, review the original advisory and prioritize the available security update, and monitor for credible exploitation evidence.
-
-**CVEs:** CVE-2026-137330
-
-### [Microsoft: November Windows updates break Autodesk cloud sync](https://www.bleepingcomputer.com/news/microsoft/microsoft-november-windows-11-updates-break-autodesk-cloud-sync/)
-
-**Low · General Cybersecurity · Score 4 · BleepingComputer**
-
-Microsoft says Autodesk users are experiencing cloud sync errors after installing the November 2026 Windows 11 security update (KB5132061) or hotpatch (KB5132043).
-
-**Why it matters:** Security teams should review the original reporting, determine whether the development affects their environment, and adjust monitoring or controls when supported by verified details.
-
-### [Critical JetBrains TeamCity Flaw Lets Attackers Hijack Build Agents Without Authentication](https://thehackernews.com/2026/12/critical-jetbrains-teamcity-flaw-lets.html)
-
-**Low · Critical Vulnerabilities · Score 4 · The Hacker News**
-
-JetBrains on Wednesday disclosed a critical security flaw impacting on-premises versions of TeamCity that could be exploited to bypass authentication and take over authorized build agents.
+Tracked as CVE-2026-136858, the flaw allows attackers to impersonate a build agent and intercept builds assigned to it.
 
 **Why it matters:** Organizations should inventory potentially affected products, review the original advisory, and monitor for credible exploitation evidence.
 
 **CVEs:** CVE-2026-136858
 
-### [Google Fixes Android Video Decoder and IMS Flaws That Could Allow RCE Without User Interaction](https://thehackernews.com/2026/12/google-fixes-android-video-decoder-and.html)
+### [Critical 21-Year-Old Linux Kernel Flaw Lets Attackers Bypass Firewalls with Crafted IPv6 Packets](https://thehackernews.com/2026/12/critical-21-year-old-linux-kernel-flaw.html)
 
-**Low · Cloud Security · Score 4 · The Hacker News**
+**Low · Critical Vulnerabilities · Score 4 · The Hacker News**
 
-Three security flaws fixed in Android 17 QPR2 could let an attacker run code on a device without any action from its user, according to the CVE descriptions Google wrote for them.
+A critical flaw in the Linux kernel's Netfilter connection tracking can let a remote attacker send crafted IPv6 traffic past stateful firewall rules to services those rules are meant to block.
 
-**Why it matters:** Security teams should review the original reporting, determine whether the development affects their environment, and adjust monitoring or controls when supported by verified details.
+**Why it matters:** Organizations should inventory potentially affected products, review the original advisory, and monitor for credible exploitation evidence.
 
-### [GitHub History Exposes Two Years of Chinese Espionage Orders](https://www.securityweek.com/github-history-exposes-two-years-of-chinese-espionage-orders/)
+**CVEs:** CVE-2026-139281
 
-**Low · Malware · Score 0 · SecurityWeek**
-
-The threat actor managed implants from public repositories, targeting victims in 23 countries with the GitDoor and GraphDoor backdoors.
-
-**Why it matters:** Security teams should review the original reporting, determine whether the development affects their environment, and adjust monitoring or controls when supported by verified details.
-
-### [How Attackers Are Adapting ClickFix Into Longer Attack Chains](https://www.bleepingcomputer.com/news/security/how-attackers-are-adapting-clickfix-into-longer-attack-chains/)
+### [Google Chrome to block ECDSA P-256 CA certs amid cryptography warnings](https://www.bleepingcomputer.com/news/security/google-chrome-to-block-ecdsa-p-256-ca-certs-amid-cryptography-warnings/)
 
 **Low · General Cybersecurity · Score 0 · BleepingComputer**
 
-ClickFix is no longer just a script download.
+Google has announced that Chrome will stop trusting digital certificates issued by certificate authorities using ECDSA P-256 keys in March 2027, as the company accelerates its transition to post-quantum cryptography.
 
 **Why it matters:** Security teams should review the original reporting, determine whether the development affects their environment, and adjust monitoring or controls when supported by verified details.
 
-### [Device-code phishing campaign plants rogue devices in 305 Entra tenants](https://www.bleepingcomputer.com/news/security/device-code-phishing-campaign-plants-rogue-devices-in-305-entra-tenants/)
+### [Hackers Target Russia and Belarus With EAGERBEE Backdoor Featuring 52-Command Spy Plugin](https://thehackernews.com/2026/12/hackers-target-russia-and-belarus-with.html)
 
-**Low · General Cybersecurity · Score 0 · BleepingComputer**
+**Low · Malware · Score 0 · The Hacker News**
 
-Hackers in an ongoing device code phishing campaign registered more than 400 rogue Windows devices in Microsoft Entra ID environments across 305 organizations.
+Cybersecurity researchers have discovered a previously undocumented plugin associated with a backdoor called EAGERBEE that has been put to use in attacks targeting Russian and Belarusian entities since 2024.
 
 **Why it matters:** Security teams should review the original reporting, determine whether the development affects their environment, and adjust monitoring or controls when supported by verified details.
 
-### [Intuit and OpenAI build NightFalcon to secure complex workflows](https://openai.com/business/customer-stories/intuit)
+### [Expanding AI access for California’s public servants](https://openai.com/index/expanding-ai-access-california-government)
 
 **Low · Artificial Intelligence · Score 0 · OpenAI News**
 
-NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.
+Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage.
 
 **Why it matters:** Security and technology teams should assess the development for changes to model risk, data handling, access controls, and their existing AI governance.
 
+### [In Other News: Exploited Veeam Bugs, AI-Assisted Linux Hacking, PLC2Shell Vulnerabilities](https://www.securityweek.com/in-other-news-exploited-veeam-bugs-ai-assisted-linux-hacking-plc2shell-vulnerabilities/)
+
+**Low · General Cybersecurity · Score 0 · SecurityWeek**
+
+Noteworthy stories that might have slipped under the radar: Nvidia chips tied to Iran satellite AI, Perplexity fends off AI attacker, OpenEMR exploitation, Gemini CLI flaw.
+
+**Why it matters:** Security teams should review the original reporting, determine whether the development affects their environment, and adjust monitoring or controls when supported by verified details.
+
+### [Vibe hacking: AI lowers the bar for tinkerers and attackers](https://www.bleepingcomputer.com/news/security/vibe-hacking-ai-lowers-the-bar-for-tinkerers-and-attackers/)
+
+**Low · Artificial Intelligence · Score 0 · BleepingComputer**
+
+AI-assisted "vibe hacking" is making it easier for people to modify their devices, conduct security research, and carry out cyberattacks.
+
+**Why it matters:** Security and technology teams should assess the development for changes to model risk, data handling, access controls, and their existing AI governance.
+
+### [Hackers use 820 YouTube videos to spread Roblox-themed malware](https://www.bleepingcomputer.com/news/security/hackers-use-820-youtube-videos-to-spread-roblox-themed-malware/)
+
+**Low · Malware · Score 0 · BleepingComputer**
+
+A campaign targeting Roblox users has promoted malicious Chrome extensions through hundreds of YouTube videos, leading viewers to download extensions that delivered information-stealing malware.
+
+**Why it matters:** Security teams should review the original reporting, determine whether the development affects their environment, and adjust monitoring or controls when supported by verified details.
+
+### [Industry Reactions to AI-Driven Encryption Warnings: Feedback Friday](https://www.securityweek.com/industry-reactions-to-ai-driven-encryption-warnings-feedback-friday/)
+
+**Low · General Cybersecurity · Score 0 · SecurityWeek**
+
+Experts commented on the NSA’s call to speed up the post-quantum transition, Anthropic’s research, and crypto agility.
+
+**Why it matters:** Security teams should review the original reporting, determine whether the development affects their environment, and adjust monitoring or controls when supported by verified details.
+
 ## Sources
 
-- The Hacker News: success (11 new)
-- BleepingComputer: success (15 new)
-- Krebs on Security: success (1 new)
-- SecurityWeek: success (10 new)
-- CISA Cybersecurity Advisories: success (1 new)
-- MIT News AI: no_new_articles (0 new)
-- Google AI: no_new_articles (0 new)
-- OpenAI News: success (8 new)
+- The Hacker News: success (13 new)
+- BleepingComputer: success (14 new)
+- Krebs on Security: no_new_articles (0 new)
+- SecurityWeek: success (9 new)
+- CISA Cybersecurity Advisories: success (2 new)
+- MIT News AI: success (2 new)
+- Google AI: success (3 new)
+- OpenAI News: success (3 new)

@@ -1,206 +1,188 @@
 # AI & Cyber Intelligence Digest
 
-Generated: 2026-12-11T06:55:50.928706+00:00
+Generated: 2026-12-12T06:54:16.493920+00:00
 
 A prioritized briefing of recent cybersecurity and artificial intelligence developments.
 
 ## Critical stories
 
-### [CISA Adds Four Known Exploited Vulnerabilities to Catalog](https://www.cisa.gov/news-events/alerts/2026/12/10/cisa-adds-four-known-exploited-vulnerabilities-catalog)
+### [CISA Adds One Known Exploited Vulnerability to Catalog](https://www.cisa.gov/news-events/alerts/2026/12/11/cisa-adds-one-known-exploited-vulnerability-catalog)
 
 **Critical · Active Exploitation · Score 61 · CISA Cybersecurity Advisories**
 
-CISA has added four new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation.
+CISA has added one new vulnerability to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation.
 
 **Why it matters:** Defenders should treat this as an immediate exposure-management priority, confirm whether affected systems are internet-facing, review available indicators, and apply verified vendor mitigations or updates.
 
-**CVEs:** CVE-2026-0342, CVE-2026-105519, CVE-2026-136858, CVE-2026-147577
+**CVEs:** CVE-2026-140097
 
-### [Critical Vulnerability Impacting ASP.NET and .NET Framework Requires Immediate Patching](https://www.cisa.gov/news-events/alerts/2026/12/10/critical-vulnerability-impacting-aspnet-and-net-framework-requires-immediate-patching)
+### [Critical Vulnerabilities Impacting ASP.NET and .NET Framework Require Immediate Patching](https://www.cisa.gov/news-events/alerts/2026/12/10/critical-vulnerabilities-impacting-aspnet-and-net-framework-require-immediate-patching)
 
-**Critical · Cloud Security · Score 61 · CISA Cybersecurity Advisories**
+**Critical · Government Advisories · Score 61 · CISA Cybersecurity Advisories**
 
-Purpose CISA strongly urges organizations to patch a critical vulnerability affecting ASP.NET on Microsoft .NET Framework hosted on Internet Information Services (IIS).
-
-**Why it matters:** Defenders should treat this as an immediate exposure-management priority, confirm whether affected systems are internet-facing, review available indicators, and apply verified vendor mitigations or updates.
-
-**CVEs:** CVE-2026-142748
-
-### [Linux Kernel Flaw Targeted in LLM-Assisted Attacks Added to CISA KEV](https://www.securityweek.com/linux-kernel-flaw-targeted-in-llm-assisted-attacks-added-to-cisa-kev/)
-
-**Critical · Government Advisories · Score 57 · SecurityWeek**
-
-The race condition flaw, tracked as CVE-2026-52910, could lead to arbitrary code execution with root privileges.
+Update December 11, 2026 : CISA has updated this Alert to include CVE-2026-105519 and reflect its addition to the Known Exploited Vulnerabilities (KEV) Catalog on Dec.
 
 **Why it matters:** Defenders should treat this as an immediate exposure-management priority, confirm whether affected systems are internet-facing, review available indicators, and apply verified vendor mitigations or updates.
 
-**CVEs:** CVE-2026-52910
-
-## High-priority stories
-
-### [Cisco warns of new Secure Email Gateway zero-day exploited in attacks](https://www.bleepingcomputer.com/news/security/cisco-warns-of-new-secure-email-gateway-zero-day-exploited-in-attacks/)
-
-**High · Active Exploitation · Score 43 · BleepingComputer**
-
-Cisco warned customers to patch an actively exploited AsyncOS zero-day flaw that lets attackers gain root-level command execution on Secure Email Gateways.
-
-**Why it matters:** Defenders should treat this as an immediate exposure-management priority, confirm whether affected systems are internet-facing, review available indicators, and apply verified vendor mitigations or updates.
-
-### [Hackers Exploit Cisco Secure Email Gateway Flaw That Can Grant Full Root Access](https://thehackernews.com/2026/12/hackers-exploit-cisco-secure-email.html)
-
-**High · Active Exploitation · Score 33 · The Hacker News**
-
-Cisco has released security updates for a Critical-severity security flaw impacting Secure Email Gateway that has come under active exploitation in the wild.
-
-**Why it matters:** Defenders should treat this as an immediate exposure-management priority, confirm whether affected systems are internet-facing, review available indicators, and apply verified vendor mitigations or updates.
-
-**CVEs:** CVE-2026-131530
+**CVEs:** CVE-2026-105519, CVE-2026-142748
 
 ## Other notable developments
 
-### [F5 Warns of Two Actively Exploited Flaws, Including Critical BIG-IP RCE Vulnerability](https://thehackernews.com/2026/12/f5-warns-of-two-actively-exploited.html)
+### [F5 warns of BIG-IP APM, AI security zero-days exploited in attacks](https://www.bleepingcomputer.com/news/security/f5-patches-big-ip-apm-ai-security-flaws-exploited-as-zero-days/)
 
-**Medium · Active Exploitation · Score 29 · The Hacker News**
+**Medium · Active Exploitation · Score 18 · BleepingComputer**
 
-Two security vulnerabilities impacting F5 BIG-IP Access Policy Manager (APM), AI Guardrails, and AI Red Team have come under active exploitation, F5 said Wednesday.
-
-**Why it matters:** Defenders should treat this as an immediate exposure-management priority, confirm whether affected systems are internet-facing, review available indicators, and apply verified vendor mitigations or updates.
-
-**CVEs:** CVE-2026-144435
-
-### [Systerel S2OPC](https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-06)
-
-**Medium · Government Advisories · Score 24 · CISA Cybersecurity Advisories**
-
-View CSAF Summary Successful exploitation of this vulnerability may allow an attacker to forge a discovery entry.
-
-**Why it matters:** Organizations should inventory potentially affected products, review the original advisory, and monitor for credible exploitation evidence.
-
-**CVEs:** CVE-2026-142466
-
-### [Sunhillo Sureline](https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-05)
-
-**Medium · Critical Vulnerabilities · Score 24 · CISA Cybersecurity Advisories**
-
-View CSAF Summary Successful exploitation of these vulnerabilities could result in unauthenticated access, execution of arbitrary commands, and data exfiltration on the target device.
-
-**Why it matters:** Organizations should inventory potentially affected products, review the original advisory, and monitor for credible exploitation evidence.
-
-**CVEs:** CVE-2026-105819
-
-### [Cirrus Link Solutions, LLC. MQTT Engine module for Inductive Automation Ignition](https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-01)
-
-**Medium · Cloud Security · Score 24 · CISA Cybersecurity Advisories**
-
-View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to cause a denial-of-service condition.
-
-**Why it matters:** Organizations should inventory potentially affected products, review the original advisory, and monitor for credible exploitation evidence.
-
-**CVEs:** CVE-2026-129747
-
-### [Dynon SkyView HDX EFIS](https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-03)
-
-**Medium · Government Advisories · Score 24 · CISA Cybersecurity Advisories**
-
-View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to execute unauthorized commands, which would impact the confidentiality, integrity, and availability of the product.
-
-**Why it matters:** Organizations should inventory potentially affected products, review the original advisory, and monitor for credible exploitation evidence.
-
-**CVEs:** CVE-2026-126927, CVE-2026-126928
-
-### [Sungrow Logger1000A](https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-04)
-
-**Medium · Critical Vulnerabilities · Score 24 · CISA Cybersecurity Advisories**
-
-View CSAF Summary Successful exploitation of these vulnerabilities could allow for an attacker to execute arbitrary code, gain unauthorized access to privileged accounts, or access hard-coded credentials.
-
-**Why it matters:** Organizations should inventory potentially affected products, review the original advisory, and monitor for credible exploitation evidence.
-
-**CVEs:** CVE-2026-125935, CVE-2026-125936
-
-### [CyberPower Systems PowerPanel Business Edition (PPBE)](https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-02)
-
-**Medium · Critical Vulnerabilities · Score 24 · CISA Cybersecurity Advisories**
-
-View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to upload and execute arbitrary code.
-
-**Why it matters:** Organizations should inventory potentially affected products, review the original advisory, and monitor for credible exploitation evidence.
-
-**CVEs:** CVE-2026-120992, CVE-2026-123004
-
-### [Mindray TE5, TE7, TE7 Max Ultrasound Machines](https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-344-01)
-
-**Medium · Critical Vulnerabilities · Score 24 · CISA Cybersecurity Advisories**
-
-View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to utilize an insecure update mechanism, obtain sensitive information, and use hard-coded credentials.
-
-**Why it matters:** Organizations should inventory potentially affected products, review the original advisory, and monitor for credible exploitation evidence.
-
-**CVEs:** CVE-2026-130825
-
-### [Microsoft releases emergency patch for new IIS zero-day exploited in attacks](https://www.bleepingcomputer.com/news/security/microsoft-releases-emergency-patch-for-new-iis-zero-day-exploited-in-attacks/)
-
-**Medium · Active Exploitation · Score 22 · BleepingComputer**
-
-Microsoft has released emergency out-of-band security updates to patch a new critical Internet Information Services (IIS) vulnerability that attackers exploited in zero-day attacks.
+F5 Networks warned customers to patch vulnerabilities in BIG-IP APM, AI Guardrails, and AI Red Team that have been exploited in zero-day attacks.
 
 **Why it matters:** Security teams should review the original reporting, determine whether the development affects their environment, and adjust monitoring or controls when supported by verified details.
 
-### [Attackers Target Ivanti ITSM Just One Day After Patch Released for CVSS 10.0 RCE Flaw](https://thehackernews.com/2026/12/attackers-target-ivanti-itsm-just-one.html)
+### [SharePoint 0-Day Exploited 2 Months Pre-Patch, NetScaler Hit With Firmware-Resistant Bootkit](https://thehackernews.com/2026/12/sharepoint-0-day-exploited-2-months-pre.html)
 
-**Medium · Critical Vulnerabilities · Score 18 · The Hacker News**
+**Medium · Active Exploitation · Score 18 · The Hacker News**
 
-Threat actors have been observed attempting to break into Ivanti IT Service Management (ITSM) and execute arbitrary code, according to telemetry data from Previdian.
+A security flaw impacting Microsoft SharePoint Server was exploited as a zero-day by a suspected China-nexus cyber espionage cluster dubbed Plume Castle (formerly UNC6851) two months before it was patched by Microsoft.
 
 **Why it matters:** Security teams should review the original reporting, determine whether the development affects their environment, and adjust monitoring or controls when supported by verified details.
 
-### [Exposed ransomware server reveals 238 compromised FortiGate firewalls](https://www.bleepingcomputer.com/news/security/exposed-ransomware-server-reveals-238-compromised-fortigate-firewalls/)
+### [Hackers Begin Probing Microsoft IIS2Bleed Flaw as NemesIIS Attacks Hit Over 3,200 Servers](https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html)
+
+**Medium · Critical Vulnerabilities · Score 14 · The Hacker News**
+
+Threat actors have been observed probing for a newly patched Microsoft HTTP.sys vulnerability called IIS2Bleed, according to Previdian.
+
+**Why it matters:** Organizations should inventory potentially affected products, review the original advisory, and monitor for credible exploitation evidence.
+
+**CVEs:** CVE-2026-145705
+
+### [Police seize Chaos ransomware sites, confirm link to BlackSuit](https://www.bleepingcomputer.com/news/security/police-seize-chaos-ransomware-sites-confirm-link-to-blacksuit/)
 
 **Low · Ransomware · Score 12 · BleepingComputer**
 
-An exposed ransomware staging server has revealed a threat actor's compromise of 238 Fortinet FortiGate firewalls across 27 countries as part of a campaign to steal credentials and breach corporate networks in ransomware attacks.
+In a joint press release on December 8, the Oldenburg Public Prosecutor's Office and the Lower Saxony State Criminal Police Office (LKA) said investigators had continued monitoring the ransomware gang after the July 2025 BlackSuit takedown.
 
 **Why it matters:** Security teams should review the original reporting, determine whether the development affects their environment, and adjust monitoring or controls when supported by verified details.
 
-### [ShinyHunters FBI breach exposed sensitive data of at least 100,000 people](https://www.bleepingcomputer.com/news/security/shinyhunters-fbi-breach-exposed-sensitive-data-of-at-least-100-000-people/)
+### [Telecom is a Production System: Closing the Enterprise Security Blind Spot](https://www.bleepingcomputer.com/news/security/telecom-is-a-production-system-closing-the-enterprise-security-blind-spot/)
 
-**Low · Ransomware · Score 12 · BleepingComputer**
+**Low · General Cybersecurity · Score 12 · BleepingComputer**
 
-The FBI informed Congress that the personal information of at least 100,000 people was compromised in a September cyberattack by the ShinyHunters extortion gang, warning that the total number of affected individuals will likely be significantly higher.
+Enterprises invest heavily in securing endpoints, cloud infrastructure, and identity systems, yet mobile networks remain a significant security blind spot.
 
 **Why it matters:** Security teams should review the original reporting, determine whether the development affects their environment, and adjust monitoring or controls when supported by verified details.
 
-### [Xage Security Raises $65 Million to Expand Zero Trust Platform](https://www.securityweek.com/xage-security-raises-65-million-to-expand-zero-trust-platform/)
+### [Authorities Dismantle Chaos Ransomware Infrastructure](https://www.securityweek.com/authorities-dismantle-chaos-ransomware-infrastructure/)
 
-**Low · Artificial Intelligence · Score 12 · SecurityWeek**
+**Low · Ransomware · Score 12 · SecurityWeek**
 
-The critical infrastructure security company extends its access controls to enterprise AI agents.
+Investigators seized the group’s Tor-based domains, and four suspected group members were arrested in Ukraine.
 
-**Why it matters:** Security and technology teams should assess the development for changes to model risk, data handling, access controls, and their existing AI governance.
+**Why it matters:** Security teams should review the original reporting, determine whether the development affects their environment, and adjust monitoring or controls when supported by verified details.
 
-### [F5 Patches Exploited BIG-IP APM, AI Security Vulnerabilities](https://www.securityweek.com/f5-patches-exploited-big-ip-apm-ai-security-vulnerabilities/)
+### [Ryanair data breach at payment provider impacts 500,000 passengers](https://www.bleepingcomputer.com/news/security/ryanair-data-breach-at-payment-provider-impacts-500-000-passengers/)
 
-**Low · AI Security · Score 8 · SecurityWeek**
+**Low · Data Breaches · Score 10 · BleepingComputer**
 
-The security defects could lead to remote code execution (RCE) or server-side request forgery (SSRF) attacks.
+Irish airline Ryanair has disclosed that a data breach at its third-party payment service provider, APEXX, exposed the personal information of approximately 500,000 passengers.
 
-**Why it matters:** Security and technology teams should assess the development for changes to model risk, data handling, access controls, and their existing AI governance.
+**Why it matters:** Potentially affected organizations and individuals should follow confirmed notifications, review exposed-data risk, and strengthen monitoring for follow-on fraud or credential abuse.
 
-### [Microsoft fixes printing issues triggered by security updates](https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-printing-issues-caused-by-november-windows-security-updates/)
+### [Avant Data Breach Impacts Close to 11 Million People](https://www.securityweek.com/avant-data-breach-impacts-close-to-11-million-people/)
+
+**Low · Data Breaches · Score 10 · SecurityWeek**
+
+With nearly 11 million people affected, the incident ranks among the largest data breaches disclosed in 2026.
+
+**Why it matters:** Potentially affected organizations and individuals should follow confirmed notifications, review exposed-data risk, and strengthen monitoring for follow-on fraud or credential abuse.
+
+### [FL Studio tells users 'please update' to fix code execution flaw](https://www.bleepingcomputer.com/news/security/fl-studio-tells-users-please-update-to-fix-code-execution-flaw/)
 
 **Low · General Cybersecurity · Score 4 · BleepingComputer**
 
-Microsoft has fixed a known issue that breaks printing for documents with complex formatting after installing the November 2026 Windows security updates.
+Image-Line is emailing FL Studio users to install an 'important' security update fixing a code execution flaw in every version from FruityLoops 2.7 through 2026.1.
+
+**Why it matters:** Security teams should review the original reporting, determine whether the development affects their environment, and adjust monitoring or controls when supported by verified details.
+
+### [Palo Alto Firewalls Targeted via Newly Patched SAML Vulnerability](https://www.securityweek.com/palo-alto-firewalls-targeted-via-newly-patched-saml-vulnerability/)
+
+**Low · Critical Vulnerabilities · Score 4 · SecurityWeek**
+
+CVE-2026-0342 is an improper validation bug in PAN-OS’s SAML authentication that could lead to denial-of-service (DoS).
+
+**Why it matters:** Organizations should inventory potentially affected products, review the original advisory, and monitor for credible exploitation evidence.
+
+**CVEs:** CVE-2026-0342
+
+### [Microsoft confirms Windows Hello issues after December updates](https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-windows-hello-issues-after-december-updates/)
+
+**Low · General Cybersecurity · Score 4 · BleepingComputer**
+
+Microsoft is working to resolve a known issue that prevents some customers from signing in to their accounts using Windows Hello after installing the December KB5135566 security update.
+
+**Why it matters:** Security teams should review the original reporting, determine whether the development affects their environment, and adjust monitoring or controls when supported by verified details.
+
+### [Citrix Patches Six Critical NetScaler Flaws That Could Allow RCE and Authentication Bypass](https://thehackernews.com/2026/12/citrix-patches-six-critical-netscaler.html)
+
+**Low · Cloud Security · Score 4 · The Hacker News**
+
+Citrix has published security updates to address multiple security flaws in customer-managed NetScaler ADC, NetScaler Gateway, and NetScaler Console products.
+
+**Why it matters:** Security teams should review the original reporting, determine whether the development affects their environment, and adjust monitoring or controls when supported by verified details.
+
+### [Logitech Harmony cloud outage leaves TV remotes unusable for days](https://www.bleepingcomputer.com/news/technology/logitech-harmony-cloud-outage-leaves-tv-remotes-unusable-for-days/)
+
+**Low · General Cybersecurity · Score 0 · BleepingComputer**
+
+Logitech Harmony users have been experiencing a widespread cloud service outage since December 9, leaving many unable to use their universal remotes to control TVs, home theater systems, and other devices.
+
+**Why it matters:** Security teams should review the original reporting, determine whether the development affects their environment, and adjust monitoring or controls when supported by verified details.
+
+### [Introducing GPT‑6.3 Astra](https://openai.com/index/introducing-gpt-6-3-astra)
+
+**Low · Artificial Intelligence · Score 0 · OpenAI News**
+
+We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.
+
+**Why it matters:** Security and technology teams should assess the development for changes to model risk, data handling, access controls, and their existing AI governance.
+
+### [Czech government shuts down IT systems to contain cyberattack](https://www.bleepingcomputer.com/news/security/czech-government-shuts-down-it-systems-to-contain-cyberattack/)
+
+**Low · General Cybersecurity · Score 0 · BleepingComputer**
+
+The Ministry of the Interior in Czechia has taken its IT systems offline as a precaution after a cyberattack described as "very serious and powerful." [...]
+
+**Why it matters:** Security teams should review the original reporting, determine whether the development affects their environment, and adjust monitoring or controls when supported by verified details.
+
+### [Unpatched critical orjson Python library flaws allow code execution](https://www.bleepingcomputer.com/news/security/unpatched-critical-orjson-python-library-flaws-allow-code-execution/)
+
+**Low · Cloud Security · Score 0 · BleepingComputer**
+
+Multiple critical vulnerabilities in orjson, a popular Python library for processing JSON data, remain unpatched, and attackers could exploit them to escalate privileges, access sensitive information, and execute arbitrary code.
+
+**Why it matters:** Security teams should review the original reporting, determine whether the development affects their environment, and adjust monitoring or controls when supported by verified details.
+
+### [In Other News: Cyber Command Hack, Celebrity Passports Exposed, Chinese Car Ban](https://www.securityweek.com/in-other-news-cyber-command-hack-celebrity-passports-exposed-chinese-car-ban/)
+
+**Low · Malware · Score 0 · SecurityWeek**
+
+Noteworthy stories that might have slipped under the radar: 3.8 million caught up in Christian dating site hack, Changi Airport intrusion hits 1.7 million travelers, LawfulRAT Mac malware.
+
+**Why it matters:** Security teams should review the original reporting, determine whether the development affects their environment, and adjust monitoring or controls when supported by verified details.
+
+### [Your Board Knows the Cybersecurity Budget. Does It Know the Recovery Time?](https://www.securityweek.com/your-board-knows-the-cybersecurity-budget-does-it-know-the-recovery-time/)
+
+**Low · General Cybersecurity · Score 0 · SecurityWeek**
+
+Preventing cyberattacks matters.
 
 **Why it matters:** Security teams should review the original reporting, determine whether the development affects their environment, and adjust monitoring or controls when supported by verified details.
 
 ## Sources
 
-- The Hacker News: success (13 new)
-- BleepingComputer: success (14 new)
-- Krebs on Security: no_new_articles (0 new)
+- The Hacker News: success (9 new)
+- BleepingComputer: success (11 new)
+- Krebs on Security: success (1 new)
 - SecurityWeek: success (10 new)
-- CISA Cybersecurity Advisories: success (9 new)
-- MIT News AI: success (1 new)
-- Google AI: success (4 new)
-- OpenAI News: success (4 new)
+- CISA Cybersecurity Advisories: success (2 new)
+- MIT News AI: no_new_articles (0 new)
+- Google AI: no_new_articles (0 new)
+- OpenAI News: success (2 new)

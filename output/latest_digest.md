@@ -1,182 +1,216 @@
 # AI & Cyber Intelligence Digest
 
-Generated: 2026-12-15T11:08:03.171604+00:00
+Generated: 2026-12-16T06:53:19.424026+00:00
 
 A prioritized briefing of recent cybersecurity and artificial intelligence developments.
 
-## Other notable developments
+## Critical stories
 
-### [Mitel Issues Revised MiCollab Hardening Script for Actively Exploited Flaws Ahead of Patches](https://thehackernews.com/2026/12/mitel-issues-revised-micollab-hardening.html)
+### [CISA Adds Two Known Exploited Vulnerabilities to Catalog](https://www.cisa.gov/news-events/alerts/2026/12/15/cisa-adds-two-known-exploited-vulnerabilities-catalog)
 
-**Medium · Active Exploitation · Score 25 · The Hacker News**
+**Critical · Active Exploitation · Score 61 · CISA Cybersecurity Advisories**
 
-Mitel has released an updated version of a hardening script to assist customers with reducing their exposure following the disclosure of security flaws in MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI) that it said are being actively exploited.
+CISA has added two new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation.
 
 **Why it matters:** Defenders should treat this as an immediate exposure-management priority, confirm whether affected systems are internet-facing, review available indicators, and apply verified vendor mitigations or updates.
 
-### [Self-Spreading Worm Exploits Critical ASP.NET RCE Flaw to Infect Microsoft IIS Servers](https://thehackernews.com/2026/12/self-spreading-worm-exploits-critical.html)
+**CVEs:** CVE-2026-123903, CVE-2026-142119
+
+## Other notable developments
+
+### [Siemens Private Mendix Platform](https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-09)
+
+**Medium · Critical Vulnerabilities · Score 28 · CISA Cybersecurity Advisories**
+
+View CSAF Summary On November 17, 2026, the OpenJDK project released security updates addressing a critical vulnerability in the hardware-accelerated Base64 decoder in the OpenJDK HotSpot JVM, commonly referred to as "Java4Shell" (tracked as CVE-2026-114938).
+
+**Why it matters:** Organizations should inventory potentially affected products, review the original advisory and prioritize the available security update, and monitor for credible exploitation evidence.
+
+**CVEs:** CVE-2026-114938
+
+### [Siemens SICAM FCM Configurator](https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-12)
+
+**Medium · Government Advisories · Score 28 · CISA Cybersecurity Advisories**
+
+View CSAF Summary SICAM FCM Configurator contains a Directory Path Traversal Vulnerability that allows an attacker to overwrite local files, which can lead to arbitrary code execution.
+
+**Why it matters:** Organizations should inventory potentially affected products, review the original advisory and prioritize the available security update, and monitor for credible exploitation evidence.
+
+**CVEs:** CVE-2026-121879
+
+### [Siemens Polarion](https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-08)
+
+**Medium · Critical Vulnerabilities · Score 24 · CISA Cybersecurity Advisories**
+
+View CSAF Summary Polarion before V2512 is affected by multiple vulnerabilities that could allow attackers to extract data, cause denial of service or execute arbitrary code.
+
+**Why it matters:** Organizations should inventory potentially affected products, review the original advisory, and monitor for credible exploitation evidence.
+
+**CVEs:** CVE-2026-33859, CVE-2026-33860
+
+### [Siemens COMOS](https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-07)
+
+**Medium · Critical Vulnerabilities · Score 24 · CISA Cybersecurity Advisories**
+
+View CSAF Summary COMOS is affected by multiple heap-based buffer overflows in the third-party component PDFium.
+
+**Why it matters:** Organizations should inventory potentially affected products, review the original advisory, and monitor for credible exploitation evidence.
+
+**CVEs:** CVE-2026-2648, CVE-2026-4455
+
+### [Siemens WIBU CodeMeter Runtime](https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-17)
+
+**Medium · Critical Vulnerabilities · Score 24 · CISA Cybersecurity Advisories**
+
+View CSAF Summary WIBU Systems published information about multiple vulnerabilities and associated fix releases of CodeMeter Runtime, a product provided by WIBU Systems and used in several Siemens industrial products.
+
+**Why it matters:** Organizations should inventory potentially affected products, review the original advisory, and monitor for credible exploitation evidence.
+
+**CVEs:** CVE-2026-81572, CVE-2026-81573, CVE-2026-81574, CVE-2026-81575, CVE-2026-81576
+
+### [Schneider Electric PowerLogic Engineering Suite](https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-05)
+
+**Medium · Government Advisories · Score 24 · CISA Cybersecurity Advisories**
+
+View CSAF Summary Schneider Electric is aware of a vulnerability in its PowerLogic Engineering Suite (PLES) product The PowerLogic Engineering Suite (PLES) product is a configuration software for digital protection, metering and control devices, providing a unified environment for configuration, integration, testing and maintenance Failure to apply the remediations provided below may risk exposure of sensitive data,
+
+**Why it matters:** Organizations should inventory potentially affected products, review the original advisory, and monitor for credible exploitation evidence.
+
+**CVEs:** CVE-2026-132613
+
+### [Siemens SENTRON 7KT PAC1261 Data Manager](https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-11)
+
+**Medium · Critical Vulnerabilities · Score 24 · CISA Cybersecurity Advisories**
+
+View CSAF Summary SENTRON 7KT PAC1261 Data Manager is affected by CVE-2026-98432.
+
+**Why it matters:** Organizations should inventory potentially affected products, review the original advisory, and monitor for credible exploitation evidence.
+
+**CVEs:** CVE-2026-98432
+
+### [Schneider Electric Modicon, PacDrive, EcoStruxure Microgrid, Battery Energy Storage System](https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-04)
+
+**Medium · Critical Vulnerabilities · Score 24 · CISA Cybersecurity Advisories**
+
+View CSAF Summary Schneider Electric is aware of a critical vulnerability CVE-2026-127148, part of the PLC2Shell research project, affecting the CODESYS Control runtime and affecting multiple Schneider Electric products.
+
+**Why it matters:** Organizations should inventory potentially affected products, review the original advisory, and monitor for credible exploitation evidence.
+
+**CVEs:** CVE-2026-127148
+
+### [Siemens SCALANCE LPE9403 and LPE9423](https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-10)
+
+**Medium · Critical Vulnerabilities · Score 24 · CISA Cybersecurity Advisories**
+
+View CSAF Summary SCALANCE LPE9403 and LPE9423 with Firmware ≤ V5.0 contain memory corruption vulnerabilities.
+
+**Why it matters:** Organizations should inventory potentially affected products, review the original advisory, and monitor for credible exploitation evidence.
+
+**CVEs:** CVE-2026-101197, CVE-2026-101198
+
+### [Siemens debsbom](https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-18)
+
+**Medium · Government Advisories · Score 24 · CISA Cybersecurity Advisories**
+
+View CSAF Summary debsbom contains an improper checksum verification vulnerability in its download functionality that could allow an attacker to introduce modified source files without detection.
+
+**Why it matters:** Organizations should inventory potentially affected products, review the original advisory, and monitor for credible exploitation evidence.
+
+**CVEs:** CVE-2026-137897
+
+### [Siemens Tecnomatix Plant Simulation](https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-16)
+
+**Medium · Critical Vulnerabilities · Score 24 · CISA Cybersecurity Advisories**
+
+View CSAF Summary Siemens Tecnomatix Plant Simulation contains two file parsing vulnerabilities that could be triggered when the application reads files in the SPP format.
+
+**Why it matters:** Organizations should inventory potentially affected products, review the original advisory, and monitor for credible exploitation evidence.
+
+**CVEs:** CVE-2026-121004, CVE-2026-121005
+
+### [Siemens Building X Access for Android/iOS](https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-06)
+
+**Medium · Critical Vulnerabilities · Score 24 · CISA Cybersecurity Advisories**
+
+View CSAF Summary Building X Access app contains multiple vulnerabilities related to handling of OAuth authorization.
+
+**Why it matters:** Organizations should inventory potentially affected products, review the original advisory, and monitor for credible exploitation evidence.
+
+**CVEs:** CVE-2026-101194, CVE-2026-101199
+
+### [Advance Care IP Nurse Call System](https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-349-01)
+
+**Medium · Government Advisories · Score 24 · CISA Cybersecurity Advisories**
+
+View CSAF Summary Successful exploitation of this vulnerability could allow an unauthenticated remote attacker to modify the device settings.
+
+**Why it matters:** Organizations should inventory potentially affected products, review the original advisory, and monitor for credible exploitation evidence.
+
+**CVEs:** CVE-2026-146700
+
+### [CISA Malcolm](https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-01)
+
+**Medium · Cloud Security · Score 24 · CISA Cybersecurity Advisories**
+
+View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to access unauthorized information, obtain credentials, and cause a denial-of-service condition.
+
+**Why it matters:** Organizations should inventory potentially affected products, review the original advisory, and monitor for credible exploitation evidence.
+
+**CVEs:** CVE-2026-140285, CVE-2026-140286
+
+### [Mitsubishi Electric GX Works3](https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-02)
+
+**Medium · Critical Vulnerabilities · Score 24 · CISA Cybersecurity Advisories**
+
+View CSAF Summary A security bypass vulnerability exists in the Block Password function of GX Works3.
+
+**Why it matters:** Organizations should inventory potentially affected products, review the original advisory, and monitor for credible exploitation evidence.
+
+**CVEs:** CVE-2026-128787
+
+### [Suspected AI Agent Exploits Critical Citrix NetScaler Flaw, Steals Configs in Six-Hour Attack](https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html)
 
 **Medium · Critical Vulnerabilities · Score 22 · The Hacker News**
 
-Cybersecurity researchers have disclosed details of a self-spreading worm that exploits the newly patched critical Microsoft ASP.NET flaw to breach vulnerable servers.
+An agentic threat actor is exploiting a newly patched critical security flaw impacting Citrix NetScaler Service Virtual Machine (SVM), according to Defused Cyber.
 
 **Why it matters:** Organizations should inventory potentially affected products, review the original advisory, and monitor for credible exploitation evidence.
 
-**CVEs:** CVE-2026-142748
+**CVEs:** CVE-2026-141110
 
-### [Attackers Exploit Critical Vite Bug to Plant Backdoor Targeting Claude Code and Codex](https://thehackernews.com/2026/12/attackers-exploit-critical-vite-bug-to.html)
+### [AI Attack Tools are Making Margin Calls on Tech Debt](https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/)
 
-**Medium · Malware · Score 22 · The Hacker News**
+**Medium · Active Exploitation · Score 18 · Krebs on Security**
 
-Threat actors are exploiting a recently patched security flaw impacting Vite to deliver a new implant designed to steal credentials and tokens associated with artificial intelligence (AI) coding tools like Anthropic Claude Code, OpenAI Codex, Google Antigravity, and Gemini CLI.
+The recent proliferation of easy to use AI-based cyberattack platforms has unleashed a torrent of data breaches and tech outages across corporate America and the U.S.
+
+**Why it matters:** Security teams should review the original reporting, determine whether the development affects their environment, and adjust monitoring or controls when supported by verified details.
+
+### [US Security Firm Accused of Arming Predator Spyware Maker With Zero-Days](https://www.securityweek.com/us-security-firm-accused-of-arming-predator-spyware-maker-with-zero-days/)
+
+**Medium · Active Exploitation · Score 18 · SecurityWeek**
+
+Kryptos Logic allegedly continued supplying exploits to Intellexa even after the spyware maker was blacklisted by the US government.
+
+**Why it matters:** Security teams should review the original reporting, determine whether the development affects their environment, and adjust monitoring or controls when supported by verified details.
+
+### [Siemens SIMATIC S7 PLCs Web Server](https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-13)
+
+**Low · Critical Vulnerabilities · Score 12 · CISA Cybersecurity Advisories**
+
+View CSAF Summary SIMATIC S7-1500 devices contain multiple vulnerabilities in the integrated web server that could allow remote attackers to retain unauthorized access through active sessions or perform unintended PLC variable writes through cross-site request forgery.
 
 **Why it matters:** Organizations should inventory potentially affected products, review the original advisory, and monitor for credible exploitation evidence.
 
-**CVEs:** CVE-2026-140097
-
-### [⚡ Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More](https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html)
-
-**Medium · Active Exploitation · Score 18 · The Hacker News**
-
-A lot of security advice boils down to checking who sent you something.
-
-**Why it matters:** Security teams should review the original reporting, determine whether the development affects their environment, and adjust monitoring or controls when supported by verified details.
-
-### [Researchers Identify Kryptos Logic as Supplier of Zero-Days Used in Predator Spyware Attacks](https://thehackernews.com/2026/12/researchers-identify-kryptos-logic-as.html)
-
-**Medium · Active Exploitation · Score 18 · The Hacker News**
-
-Kryptos Logic, a U.S.
-
-**Why it matters:** Security teams should review the original reporting, determine whether the development affects their environment, and adjust monitoring or controls when supported by verified details.
-
-### [Police Seize Over 300 Servers and Domains, €3 Million in Akira Ransomware Takedown](https://thehackernews.com/2026/12/police-seize-over-300-servers-and.html)
-
-**Low · Ransomware · Score 12 · The Hacker News**
-
-An international law enforcement operation dubbed Dystopia has announced the takedown of infrastructure operated by Akira, a notorious ransomware group responsible for hundreds of victims globally and hundreds of millions of dollars in extorted funds.
-
-**Why it matters:** Security teams should review the original reporting, determine whether the development affects their environment, and adjust monitoring or controls when supported by verified details.
-
-### [Akira ransomware disrupted in global takedown of 300 servers, domains](https://www.bleepingcomputer.com/news/security/akira-ransomware-disrupted-in-global-takedown-of-300-servers-domains/)
-
-**Low · Ransomware · Score 12 · BleepingComputer**
-
-An international law enforcement operation targeting the Akira ransomware gang has led to the arrest of a suspected member in Romania, the seizure or disruption of more than 300 servers and domains, and the seizure of more than €3 million in cryptocurrency and fiat currency.
-
-**Why it matters:** Security teams should review the original reporting, determine whether the development affects their environment, and adjust monitoring or controls when supported by verified details.
-
-### [Backup is now a security control: Building the 2027 MSP stack](https://www.bleepingcomputer.com/news/security/backup-is-now-a-security-control-building-the-2027-msp-stack/)
-
-**Low · Ransomware · Score 12 · BleepingComputer**
-
-Ransomware attackers are targeting backup infrastructure to destroy recovery options before encrypting systems.
-
-**Why it matters:** Security teams should review the original reporting, determine whether the development affects their environment, and adjust monitoring or controls when supported by verified details.
-
-### [Suspected Kazu Ransomware Operator Arrested in Morocco](https://www.securityweek.com/suspected-kazu-ransomware-operator-arrested-in-morocco/)
-
-**Low · Ransomware · Score 12 · SecurityWeek**
-
-Active since mid-2025, the gang has hit at least 42 organizations across multiple sectors, including healthcare and government.
-
-**Why it matters:** Security teams should review the original reporting, determine whether the development affects their environment, and adjust monitoring or controls when supported by verified details.
-
-### [US Government Servers Hacked via NemesIIS Flaw in AI-Driven Attacks](https://www.securityweek.com/us-government-servers-hacked-via-nemesiis-flaw-in-ai-driven-attacks/)
-
-**Low · Ransomware · Score 12 · SecurityWeek**
-
-A Chinese-speaking actor likely leveraged Artex to plant webshells as ransomware groups started exploiting NemesIIS.
-
-**Why it matters:** Security teams should review the original reporting, determine whether the development affects their environment, and adjust monitoring or controls when supported by verified details.
-
-### [British Leader Says Russia was Behind a Cyberattack on the UK Energy Sector in June](https://www.securityweek.com/british-leader-says-russia-was-behind-a-cyberattack-on-the-uk-energy-sector-in-june/)
-
-**Low · General Cybersecurity · Score 12 · SecurityWeek**
-
-The British government did not give details of the attack but said it had only a limited impact and did not threaten the energy supply.
-
-**Why it matters:** Security teams should review the original reporting, determine whether the development affects their environment, and adjust monitoring or controls when supported by verified details.
-
-### [Barnes & Noble discloses data breach exposing customer info](https://www.bleepingcomputer.com/news/security/barnes-and-noble-discloses-data-breach-exposing-customer-info/)
-
-**Low · Data Breaches · Score 10 · BleepingComputer**
-
-US retail bookstore chain giant Barnes & Noble has warned customers that their data was exposed after hackers breached one of its service providers.
-
-**Why it matters:** Potentially affected organizations and individuals should follow confirmed notifications, review exposed-data risk, and strengthen monitoring for follow-on fraud or credential abuse.
-
-### [MedCom Solutions Data Breach Affects 500,000 People](https://www.securityweek.com/medcom-solutions-data-breach-affects-500000-people/)
-
-**Low · Data Breaches · Score 10 · SecurityWeek**
-
-Hackers stole patient information from MedCom servers hosted and managed by a third-party service provider.
-
-**Why it matters:** Potentially affected organizations and individuals should follow confirmed notifications, review exposed-data risk, and strengthen monitoring for follow-on fraud or credential abuse.
-
-### [Deloitte Notifies US Employees of Payroll Data Breach](https://www.securityweek.com/deloitte-notifies-us-employees-of-payroll-data-breach/)
-
-**Low · Data Breaches · Score 10 · SecurityWeek**
-
-In September, a threat actor accessed Deloitte’s payroll records, which contain employees’ personal and financial information.
-
-**Why it matters:** Potentially affected organizations and individuals should follow confirmed notifications, review exposed-data risk, and strengthen monitoring for follow-on fraud or credential abuse.
-
-### [Deloitte discloses data breach affecting employee payroll info](https://www.bleepingcomputer.com/news/security/deloitte-discloses-data-breach-affecting-employee-payroll-info/)
-
-**Low · Data Breaches · Score 10 · BleepingComputer**
-
-Accounting and consulting giant Deloitte is notifying employees that attackers accessed their payroll records and personal information in September.
-
-**Why it matters:** Potentially affected organizations and individuals should follow confirmed notifications, review exposed-data risk, and strengthen monitoring for follow-on fraud or credential abuse.
-
-### [G7 Cybersecurity Working Group Statement on Strengthening Small and Medium-Sized Enterprises’ Cybersecurity Capabilities](https://www.cisa.gov/resources-tools/resources/g7-cybersecurity-working-group-statement-strengthening-small-and-medium-sized-enterprises)
-
-**Low · Supply Chain · Score 8 · CISA Cybersecurity Advisories**
-
-This joint statement from the Cybersecurity and Infrastructure Security Agency (CISA) and Group of Seven (G7) Cybersecurity Working Group partners recognizes the important role small and medium enterprises (SMEs) play in national economies, employment, and global supply chains.
-
-**Why it matters:** Security teams should review the original reporting, determine whether the development affects their environment, and adjust monitoring or controls when supported by verified details.
-
-### [Microsoft warns of freezes, performance issues on PCs without TPM](https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-of-performance-issues-after-november-windows-updates/)
-
-**Low · General Cybersecurity · Score 4 · BleepingComputer**
-
-Microsoft warned customers on Monday that systems without a Trusted Platform Module (TPM) 2.0 may experience performance issues and freezes after installing the November 2026 security updates.
-
-**Why it matters:** Security teams should review the original reporting, determine whether the development affects their environment, and adjust monitoring or controls when supported by verified details.
-
-### [Microsoft: Windows Server 2016 reaches end of support next month](https://www.bleepingcomputer.com/news/microsoft/microsoft-windows-server-2016-reaches-end-of-support-next-month/)
-
-**Low · General Cybersecurity · Score 4 · BleepingComputer**
-
-Microsoft has reminded admins that Windows Server 2016 will stop receiving security updates next month, when it reaches end of support.
-
-**Why it matters:** Security teams should review the original reporting, determine whether the development affects their environment, and adjust monitoring or controls when supported by verified details.
-
-### [Microsoft says December security updates may fail on some PCs](https://www.bleepingcomputer.com/news/microsoft/microsoft-says-december-windows-updates-may-fail-on-some-pcs/)
-
-**Low · General Cybersecurity · Score 4 · BleepingComputer**
-
-Microsoft is investigating December 2026 security update installation failures affecting systems after installing updates released since October.
-
-**Why it matters:** Security teams should review the original reporting, determine whether the development affects their environment, and adjust monitoring or controls when supported by verified details.
-
-### [Microsoft releases emergency fix for Windows Bluetooth issues](https://www.bleepingcomputer.com/news/microsoft/microsoft-releases-emergency-fix-for-windows-bluetooth-issues/)
-
-**Low · General Cybersecurity · Score 4 · BleepingComputer**
-
-Microsoft has released emergency updates to resolve a known issue that causes Bluetooth hands-free calling issues after installing this month's Windows 11 KB5135566 security update.
-
-**Why it matters:** Security teams should review the original reporting, determine whether the development affects their environment, and adjust monitoring or controls when supported by verified details.
+**CVEs:** CVE-2026-133110, CVE-2026-135681, CVE-2026-136204
 
 ## Sources
 
-- The Hacker News: success (13 new)
-- BleepingComputer: success (14 new)
-- Krebs on Security: no_new_articles (0 new)
-- SecurityWeek: success (10 new)
-- CISA Cybersecurity Advisories: success (1 new)
-- MIT News AI: success (1 new)
-- Google AI: no_new_articles (0 new)
-- OpenAI News: success (7 new)
+- The Hacker News: success (6 new)
+- BleepingComputer: success (6 new)
+- Krebs on Security: success (1 new)
+- SecurityWeek: success (9 new)
+- CISA Cybersecurity Advisories: success (20 new)
+- MIT News AI: no_new_articles (0 new)
+- Google AI: success (4 new)
+- OpenAI News: success (4 new)

@@ -1,204 +1,190 @@
 # AI & Cyber Intelligence Digest
 
-Generated: 2026-12-17T18:48:12.641090+00:00
+Generated: 2026-12-18T18:35:52.399200+00:00
 
 A prioritized briefing of recent cybersecurity and artificial intelligence developments.
 
-## High-priority stories
+## Critical stories
 
-### [When Attackers Move at Machine Speed: 7 Predictions for Cybersecurity in 2027](https://thehackernews.com/2026/12/when-attackers-move-at-machine-speed-7.html)
+### [CISA Adds Three Known Exploited Vulnerabilities to Catalog](https://www.cisa.gov/news-events/alerts/2026/12/17/cisa-adds-three-known-exploited-vulnerabilities-catalog)
 
-**High · Government Advisories · Score 53 · The Hacker News**
+**Critical · Active Exploitation · Score 61 · CISA Cybersecurity Advisories**
 
-AI systems are getting better at finding and exploiting software flaws, changing the cybersecurity world in ways I haven’t seen in thirty years in the industry.
-
-**Why it matters:** Defenders should treat this as an immediate exposure-management priority, confirm whether affected systems are internet-facing, review available indicators, and apply verified vendor mitigations or updates.
-
-### [Hackers Exploit Critical FortiWeb Flaw to Plant Admin Backdoors that Survive Patching](https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html)
-
-**High · Active Exploitation · Score 47 · The Hacker News**
-
-A newly patched critical security flaw impacting Fortinet FortiWeb has come under active exploitation in the wild.
+CISA has added three new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation.
 
 **Why it matters:** Defenders should treat this as an immediate exposure-management priority, confirm whether affected systems are internet-facing, review available indicators, and apply verified vendor mitigations or updates.
 
-**CVEs:** CVE-2026-142383
+**CVEs:** CVE-2026-133146, CVE-2026-151754, CVE-2026-154269
 
 ## Other notable developments
 
-### [Drupal Warns of Actively Exploited Critical JSON:API Flaw That Can Expose Restricted Data](https://thehackernews.com/2026/12/drupal-warns-of-actively-exploited.html)
+### [Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs](https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html)
 
-**Medium · Active Exploitation · Score 25 · The Hacker News**
+**Medium · Critical Vulnerabilities · Score 22 · The Hacker News**
 
-Attackers are exploiting a critical vulnerability in Drupal's core JSON:API module that can expose restricted site data, the Drupal security team said yesterday.
-
-**Why it matters:** Defenders should treat this as an immediate exposure-management priority, confirm whether affected systems are internet-facing, review available indicators, and apply verified vendor mitigations or updates.
-
-### [Inductive Automation Ignition](https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-03)
-
-**Medium · Government Advisories · Score 24 · CISA Cybersecurity Advisories**
-
-View CSAF Summary Successful exploitation of this vulnerability may allow modification of database records within the datasource account's permissions.
+Mitel on Thursday confirmed that threat actors are exploiting eight vulnerabilities in MiCollab and MiVoice Business Solution Virtual Instance (MiVB SVI), days after it released an updated hardening script to help customers mitigate their exposure.
 
 **Why it matters:** Organizations should inventory potentially affected products, review the original advisory, and monitor for credible exploitation evidence.
 
-**CVEs:** CVE-2026-146833
+**CVEs:** CVE-2026-146888
 
-### [Lantronix Inc. EDS5000](https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-05)
+### [Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution](https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html)
 
-**Medium · Government Advisories · Score 24 · CISA Cybersecurity Advisories**
+**Medium · Cloud Security · Score 22 · The Hacker News**
 
-View CSAF Summary Successful exploitation of this vulnerability could allow an unauthenticated attacker to make the root-privileged service create or overwrite a predictable file with attacker supplied content.
-
-**Why it matters:** Organizations should inventory potentially affected products, review the original advisory, and monitor for credible exploitation evidence.
-
-**CVEs:** CVE-2026-147700
-
-### [DPS Telecom NetGuardian832-G5](https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-02)
-
-**Medium · Critical Vulnerabilities · Score 24 · CISA Cybersecurity Advisories**
-
-View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to take full control of the device.
+ServiceNow has shipped updates to fix three security flaws in the ServiceNow AI Platform, including one critical-rated flaw that could allow arbitrary code execution on an affected instance.
 
 **Why it matters:** Organizations should inventory potentially affected products, review the original advisory, and monitor for credible exploitation evidence.
 
-**CVEs:** CVE-2026-134590, CVE-2026-134906
+**CVEs:** CVE-2026-138442
 
-### [Crebri Technologies ERP](https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-01)
+### [SonicWall Warns of Suspected Exploitation Attempts Targeting Critical SMA 1000 Vulnerability](https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html)
 
-**Medium · Government Advisories · Score 24 · CISA Cybersecurity Advisories**
+**Medium · Critical Vulnerabilities · Score 22 · The Hacker News**
 
-View CSAF Summary Successful exploitation of this vulnerability could allow an unauthenticated attacker to take over user accounts.
-
-**Why it matters:** Organizations should inventory potentially affected products, review the original advisory, and monitor for credible exploitation evidence.
-
-**CVEs:** CVE-2026-147536
-
-### [Tenda Technology Co. HG15](https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-07)
-
-**Medium · Malware · Score 24 · CISA Cybersecurity Advisories**
-
-View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to gain full administrative access to the device, alter firewall rules, and expose a root-owned telnet service.
+SonicWall has released security fixes to address a critical vulnerability impacting SMA 1000 Series appliances that's believed to have witnessed exploitation attempts in the wild.
 
 **Why it matters:** Organizations should inventory potentially affected products, review the original advisory, and monitor for credible exploitation evidence.
 
-**CVEs:** CVE-2026-134905, CVE-2026-146410
+**CVEs:** CVE-2026-152654
 
-### [Tozed Kangwei ZLT X300 5G CPE Router](https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-08)
+### [Critical VMware Flaws Could Enable VM Escape and Arbitrary Code Execution on Hosts](https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html)
 
-**Medium · Government Advisories · Score 24 · CISA Cybersecurity Advisories**
+**Medium · Cloud Security · Score 22 · The Hacker News**
 
-View CSAF Summary Successful exploitation of this vulnerability could allow an attacker to inject arbitrary commands, which would result in code execution.
-
-**Why it matters:** Organizations should inventory potentially affected products, review the original advisory, and monitor for credible exploitation evidence.
-
-**CVEs:** CVE-2026-147761
-
-### [Tycon Systems TPDIN-SC48-20](https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-09)
-
-**Medium · Critical Vulnerabilities · Score 24 · CISA Cybersecurity Advisories**
-
-View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to operate relays and port power without authorization, disclose stored credentials, cause a denial-of-service condition, and execute arbitrary code.
+Broadcom on Thursday released updates to address 13 security vulnerabilities impacting VMware ESX, vCenter, Workstation, Fusion, and Remote Console, including three critical-severity issues that could be exploited to execute arbitrary code on the system.
 
 **Why it matters:** Organizations should inventory potentially affected products, review the original advisory, and monitor for credible exploitation evidence.
 
-**CVEs:** CVE-2026-149932, CVE-2026-149933
+**CVEs:** CVE-2026-149556
 
-### [OFFIS DCMTK](https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-351-01)
+### [New Barracuda ESG vulnerability exploited in zero-day attacks](https://www.bleepingcomputer.com/news/security/barracuda-patches-security-gateway-zero-day-exploited-in-attacks/)
 
-**Medium · Critical Vulnerabilities · Score 24 · CISA Cybersecurity Advisories**
+**Medium · Active Exploitation · Score 18 · BleepingComputer**
 
-View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to trigger a memory leak or cause a denial-of-service condition.
-
-**Why it matters:** Organizations should inventory potentially affected products, review the original advisory, and monitor for credible exploitation evidence.
-
-**CVEs:** CVE-2026-125131, CVE-2026-44031
-
-### [Netis Systems MW5360](https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-06)
-
-**Medium · Government Advisories · Score 24 · CISA Cybersecurity Advisories**
-
-View CSAF Summary Successful exploitation of this vulnerability could allow an attacker to take full control of the device, execute arbitrary commands, or disrupt network connectivity for connected systems.
-
-**Why it matters:** Organizations should inventory potentially affected products, review the original advisory, and monitor for credible exploitation evidence.
-
-**CVEs:** CVE-2026-144285
-
-### [Oxford Instruments Imaris Viewer](https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-351-02)
-
-**Medium · Critical Vulnerabilities · Score 24 · CISA Cybersecurity Advisories**
-
-View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to disclosure information and execute arbitrary code.
-
-**Why it matters:** Organizations should inventory potentially affected products, review the original advisory, and monitor for credible exploitation evidence.
-
-**CVEs:** CVE-2026-1234, CVE-2026-12345
-
-### [LPD-MAX LPD-503](https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-04)
-
-**Medium · Government Advisories · Score 24 · CISA Cybersecurity Advisories**
-
-View CSAF Summary Successful exploitation of this vulnerability could allow an unauthenticated attacker to view and modify the device's network and Modbus configuration.
-
-**Why it matters:** Organizations should inventory potentially affected products, review the original advisory, and monitor for credible exploitation evidence.
-
-**CVEs:** CVE-2026-123793
-
-### [NemesIIS exploitation: From reconnaissance to ransomware](https://www.bleepingcomputer.com/news/security/nemesiis-exploitation-from-reconnaissance-to-ransomware/)
-
-**Low · Ransomware · Score 12 · BleepingComputer**
-
-NemesIIS attacks have escalated from reconnaissance to ransomware deployment, highlighting the risks of returning compromised IIS servers to service.
+Barracuda Networks has released security patches to fix an Email Security Gateway (ESG) vulnerability exploited in command injection attacks.
 
 **Why it matters:** Security teams should review the original reporting, determine whether the development affects their environment, and adjust monitoring or controls when supported by verified details.
 
-### [Abbott Data Breach Reportedly Impacts 14.5 Million People](https://www.securityweek.com/abbott-data-breach-reportedly-impacts-14-5-million-people/)
+### [To adapt an AI model to a small device, keep its training notes concise](https://news.mit.edu/2026/to-adapt-ai-model-to-small-device-keep-training-notes-concise-1217)
+
+**Low · Nation-State Activity · Score 12 · MIT News AI**
+
+AI models tend to write out all their calculations during training, but a new method helps them summarize those calculations, saving memory on hardware with limited computing power.
+
+**Why it matters:** Security teams should review the original reporting, determine whether the development affects their environment, and adjust monitoring or controls when supported by verified details.
+
+### [Fake Job Interview Led to 1Password Data Breach](https://www.securityweek.com/fake-job-interview-led-to-1password-data-breach/)
 
 **Low · Data Breaches · Score 10 · SecurityWeek**
 
-Abbott has started notifying people affected by the cyberattack on its Cancer Diagnostics business, formerly Exact Sciences.
+A threat actor targeted a 1Password developer, stole their GitHub CLI OAuth token, and used it to download data and push malicious code.
 
 **Why it matters:** Potentially affected organizations and individuals should follow confirmed notifications, review exposed-data risk, and strengthen monitoring for follow-on fraud or credential abuse.
 
-### [US Justice Department confirms cyberattack amid AI hacking wave](https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/)
+### [Deloitte data breach exposed info of nearly 390,000 employees](https://www.bleepingcomputer.com/news/security/deloitte-breach-exposed-payroll-data-of-nearly-390-000-employees/)
 
 **Low · Data Breaches · Score 10 · BleepingComputer**
 
-The U.S.
+Deloitte, one of the world's largest accounting firms, revealed earlier this week that attackers stole the payroll data of nearly 390,000 employees in a September hack.
 
 **Why it matters:** Potentially affected organizations and individuals should follow confirmed notifications, review exposed-data risk, and strengthen monitoring for follow-on fraud or credential abuse.
 
-### [Luxury watchmaker OMEGA discloses data breach impacting customers](https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers/)
+### [Booking.com warns of third-party breach exposing ID verification data](https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/)
 
 **Low · Data Breaches · Score 10 · BleepingComputer**
 
-Luxury Swiss watchmaker OMEGA disclosed that hackers exploited a vulnerability in a third-party component to access customers' personal data.
+Booking.com is warning about a data breach at a third-party identity verification service provider that exposed potentially sensitive personal information, including identification document data.
 
 **Why it matters:** Potentially affected organizations and individuals should follow confirmed notifications, review exposed-data risk, and strengthen monitoring for follow-on fraud or credential abuse.
 
-### [PHP Security Updates Resolve Critical Code Execution Vulnerabilities](https://www.securityweek.com/php-security-updates-resolve-critical-code-execution-vulnerabilities/)
+### [How to Prove Your AI Guardrails Stop Real Attacks](https://thehackernews.com/2026/12/how-to-prove-your-ai-guardrails-stop.html)
 
-**Low · General Cybersecurity · Score 4 · SecurityWeek**
+**Low · AI Security · Score 8 · The Hacker News**
 
-The new PHP releases resolve five critical security defects, three high-severity issues, and seven moderate-severity flaws.
+Security teams test their firewalls, EDR systems, and email gateways on a schedule, because experience has taught them that a configured control is not necessarily an effective one.
+
+**Why it matters:** Security and technology teams should assess the development for changes to model risk, data handling, access controls, and their existing AI governance.
+
+### [New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks](https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html)
+
+**Low · Malware · Score 0 · The Hacker News**
+
+ClickFix social engineering lures served on compromised WordPress sites and delivered via the KongTuke traffic distribution system (TDS) are being used to deploy a new Rust-based backdoor called SUOMIRAT.
 
 **Why it matters:** Security teams should review the original reporting, determine whether the development affects their environment, and adjust monitoring or controls when supported by verified details.
 
-### [PHP fixes two critical RCE flaws in Apache mod_php](https://www.bleepingcomputer.com/news/security/php-fixes-two-critical-rce-flaws-in-apache-mod-php/)
+### [Concerto Biosciences is tapping into the power of microbial communities](https://news.mit.edu/2026/concerto-biosciences-tapping-into-power-microbial-communities-1218)
 
-**Low · Cloud Security · Score 4 · BleepingComputer**
+**Low · Artificial Intelligence · Score 0 · MIT News AI**
 
-The PHP development team has released security updates for multiple vulnerabilities, including two critical flaws that could allow unauthenticated attackers to remotely execute code on Apache web servers.
+The alumni-founded startup’s phone-sized chip has analyzed 75 million distinct combinations of microbes to help develop treatments and other products.
+
+**Why it matters:** Security and technology teams should assess the development for changes to model risk, data handling, access controls, and their existing AI governance.
+
+### [Chatbots Are Your Frontline and Your Biggest Risk](https://www.bleepingcomputer.com/news/security/chatbots-are-your-frontline-and-your-biggest-risk/)
+
+**Low · General Cybersecurity · Score 0 · BleepingComputer**
+
+AI chatbots can violate company policies, disclose sensitive information, and create regulatory risks even when interacting with well-intentioned users.
+
+**Why it matters:** Security teams should review the original reporting, determine whether the development affects their environment, and adjust monitoring or controls when supported by verified details.
+
+### [In Other News: Deloitte Breach Affects 390k, Google’s Gemini Titanium, Record Crypto Theft](https://www.securityweek.com/in-other-news-deloitte-breach-affects-390k-googles-gemini-titanium-record-crypto-theft/)
+
+**Low · Cloud Security · Score 0 · SecurityWeek**
+
+Noteworthy stories that might have slipped under the radar: NemesIIS worm, Barnes & Noble cybersecurity incident, critical VMware Kubernetes flaw.
+
+**Why it matters:** Security teams should review the original reporting, determine whether the development affects their environment, and adjust monitoring or controls when supported by verified details.
+
+### [Microsoft Security Scan Triggered Major Azure Outage](https://www.securityweek.com/microsoft-security-scan-triggered-major-azure-outage/)
+
+**Low · Cloud Security · Score 0 · SecurityWeek**
+
+An internal security scan exposed a dormant Host Agent bug, knocking Azure Storage servers offline across multiple regions.
+
+**Why it matters:** Security teams should review the original reporting, determine whether the development affects their environment, and adjust monitoring or controls when supported by verified details.
+
+### [Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft](https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html)
+
+**Low · Cloud Security · Score 0 · The Hacker News**
+
+Flaws in the LiteLLM proxy could let a caller with any valid key take full administrative control of the gateway and read the secrets it holds, including AI provider keys and its master key, the project's maintainers disclosed today in five security advisories.
+
+**Why it matters:** Security teams should review the original reporting, determine whether the development affects their environment, and adjust monitoring or controls when supported by verified details.
+
+### [Critical Ping Identity Vulnerability Exploited in Attacks](https://www.securityweek.com/critical-ping-identity-vulnerability-exploited-in-attacks/)
+
+**Low · General Cybersecurity · Score 0 · SecurityWeek**
+
+An improper validation vulnerability in default, unhardened self-hosted PingAM installations could allow attackers to gain elevated access.
+
+**Why it matters:** Security teams should review the original reporting, determine whether the development affects their environment, and adjust monitoring or controls when supported by verified details.
+
+### [Suspected Iranian Hackers Use Fake Atlantic Council and CBS News Sites to Deliver Backdoors](https://thehackernews.com/2026/12/suspected-iranian-hackers-use-fake.html)
+
+**Low · Malware · Score 0 · The Hacker News**
+
+A suspected Iranian cyber espionage campaign has leveraged fake Atlantic Council and CBS News pages to host macOS and Windows backdoors, according to new findings from Iru.
+
+**Why it matters:** Security teams should review the original reporting, determine whether the development affects their environment, and adjust monitoring or controls when supported by verified details.
+
+### [Apache Traffic Server Patches 39 Vulnerabilities, Including Two CVSS 3.1 Flaws Scoring 10.0](https://thehackernews.com/2026/12/apache-traffic-server-patches-39.html)
+
+**Low · Cloud Security · Score 0 · The Hacker News**
+
+The Apache Software Foundation has fixed 39 security flaws in Apache Traffic Server, an open-source caching proxy that sits in front of websites and content delivery networks.
 
 **Why it matters:** Security teams should review the original reporting, determine whether the development affects their environment, and adjust monitoring or controls when supported by verified details.
 
 ## Sources
 
-- The Hacker News: success (13 new)
-- BleepingComputer: success (11 new)
+- The Hacker News: success (14 new)
+- BleepingComputer: success (7 new)
 - Krebs on Security: no_new_articles (0 new)
-- SecurityWeek: success (7 new)
-- CISA Cybersecurity Advisories: success (11 new)
-- MIT News AI: no_new_articles (0 new)
-- Google AI: success (3 new)
-- OpenAI News: success (2 new)
+- SecurityWeek: success (8 new)
+- CISA Cybersecurity Advisories: success (1 new)
+- MIT News AI: success (2 new)
+- Google AI: no_new_articles (0 new)
+- OpenAI News: success (3 new)

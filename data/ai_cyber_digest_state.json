@@ -1852,7 +1852,18 @@
     "https://www.securityweek.com/palo-alto-networks-to-acquire-terra-security-in-reported-500-million-deal/",
     "https://www.securityweek.com/open-source-projects-fix-21000-issues-reported-by-anthropics-ai-scanner/",
     "https://news.mit.edu/2026/mit-cop31-progress-beyond-negotiating-table-1224",
-    "https://openai.com/index/surprising-agent-behavior-in-eim1"
+    "https://openai.com/index/surprising-agent-behavior-in-eim1",
+    "https://thehackernews.com/2026/12/attacker-abuses-universitys-firewall-in.html",
+    "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html",
+    "https://thehackernews.com/2026/12/adminer-fixes-critical-pre-auth-rce.html",
+    "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html",
+    "https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html",
+    "https://thehackernews.com/2026/12/researchers-exploit-ios-certificate.html",
+    "https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html",
+    "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html",
+    "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
+    "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
+    "https://www.securityweek.com/in-other-news-rsa-quantum-research-polish-energy-firms-hacked-unpatched-windows-smb-flaw/"
   ],
-  "last_digest": "2026-12-24T19:45:22.762124+00:00"
+  "last_digest": "2026-12-25T19:32:04.172814+00:00"
 }

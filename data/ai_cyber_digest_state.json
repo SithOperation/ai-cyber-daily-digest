@@ -1951,7 +1951,26 @@
     "https://www.securityweek.com/wyoming-becomes-fourth-state-to-declare-cyber-emergency-in-december/",
     "https://www.securityweek.com/critical-bytedance-ai-agent-vulnerability-exploited-in-attacks/",
     "https://www.securityweek.com/eztaxreturn-data-breach-impacts-2-6-million-people/",
-    "https://www.cisa.gov/news-events/alerts/2026/12/30/cisa-adds-eight-known-exploited-vulnerabilities-catalog"
+    "https://www.cisa.gov/news-events/alerts/2026/12/30/cisa-adds-eight-known-exploited-vulnerabilities-catalog",
+    "https://thehackernews.com/2026/12/zerotier-discloses-breach-linked-to.html",
+    "https://thehackernews.com/2026/12/github-rushes-to-fix-flaw-that-could.html",
+    "https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html",
+    "https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html",
+    "https://thehackernews.com/2026/12/google-rolls-out-post-quantum-tls.html",
+    "https://thehackernews.com/2026/12/nsa-cisa-urge-immediate-action-on-3.html",
+    "https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html",
+    "https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html",
+    "https://www.bleepingcomputer.com/news/security/anthropic-confirms-failed-cyberattacks-amid-google-ai-breach/",
+    "https://www.bleepingcomputer.com/news/security/vail-resorts-data-breach-exposed-personal-info-of-89-million-guests/",
+    "https://www.bleepingcomputer.com/news/security/zoho-confirms-data-breach-after-hackers-compromise-employee-accounts/",
+    "https://www.bleepingcomputer.com/news/security/vim-flaw-lets-a-crafted-text-file-run-commands-when-opened/",
+    "https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/",
+    "https://www.securityweek.com/in-other-news-anthropic-foils-cyberattacks-100k-starlink-hack-linux-backdoor/",
+    "https://www.securityweek.com/third-vmware-vcenter-flaw-flagged-as-exploited-in-two-months/",
+    "https://www.securityweek.com/zoho-customer-data-exfiltrated-in-social-engineering-attack/",
+    "https://www.securityweek.com/us-government-names-crypto-algorithms-at-risk-from-ai-discoveries/",
+    "https://www.cisa.gov/news-events/alerts/2026/12/31/cisa-adds-one-known-exploited-vulnerability-catalog",
+    "https://news.mit.edu/2026/ai-powered-approach-could-unlock-more-powerful-magnets-fusion-energy-1231"
   ],
-  "last_digest": "2026-12-30T20:31:29.945607+00:00"
+  "last_digest": "2026-12-31T20:45:55.470693+00:00"
 }
